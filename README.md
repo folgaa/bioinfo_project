@@ -1,1 +1,1 @@
-# bioinfo_project
+# bioinfo_scripts
